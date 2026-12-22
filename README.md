@@ -91,6 +91,7 @@ Models generate internal visual representations (mental imagery) to aid reasonin
 |------|-------|:---:|:---:|----------|
 | 2025-06 | [Machine Mental Imagery](https://arxiv.org/abs/2506.17218) | Mirage | — | Interleave latent visual tokens mimicking human mental imagery |
 | 2025-10 | [Latent Sketchpad](https://arxiv.org/abs/2510.24514) | Sketchpad | — | Internal visual sketchpad with Vision Head and Sketch Decoder |
+| 2026-10 | [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) | Ψ-0.6 | arXiv | Generates imagined views as intermediate evidence for spatial questions. |
 
 ### 🔹 4. Domain-Specific Latent Reasoning
 
